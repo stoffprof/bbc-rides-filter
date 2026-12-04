@@ -2,7 +2,7 @@
 
 A GitHub Actions job that scrapes the
 [Bloomington Bicycle Club](https://www.bloomingtonbicycleclub.org/content.aspx?page_id=4001&club_id=144345&action=cira&vm=MonthView&sif=0)
-ride calendar every 3 hours and publishes it on GitHub Pages as subscribable
+ride calendar every 8 hours and publishes it on GitHub Pages as subscribable
 ICS feeds, filtered by ride type.
 
 The club's calendar moved from a public Google Calendar to ClubExpress,
